@@ -1,8 +1,17 @@
 # 🌦️ AtmosIQ — AI-Powered Weather Intelligence Platform
 
-\<p align="center">   \*\*Turning Weather Data into Intelligent Insights with Python, Data Analytics and Generative AI\*\* \</p>
+<p align="center">
 
-\<p align="center">   \<a href="[https://yesankarprajyot123-atmosiq-app-hxuniq.streamlit.app/](https://yesankarprajyot123-atmosiq-app-hxuniq.streamlit.app/)">🚀 Live Application\</a> •   \<a href="[https://github.com/yesankarprajyot123/AtmosIQ](https://github.com/yesankarprajyot123/AtmosIQ)">💻 GitHub Repository\</a> \</p>
+**Turning Weather Data into Intelligent Insights with Python, Data Analytics and Generative AI**
+
+</p>
+
+<p align="center">
+
+🚀 [Live Application](https://yesankarprajyot123-atmosiq-app-hxuniq.streamlit.app/) | 💻 [GitHub Repository](https://github.com/yesankarprajyot123/AtmosIQ)
+
+</p>
+
 
 ---
 
